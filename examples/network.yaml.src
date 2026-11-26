@@ -1,0 +1,14 @@
+var PORT := 8080.0;
+var WORKERS := [+ 2.0 2.0];
+
+{
+    SERVICE => {
+        PORT => [+ PORT 0.0],
+        WORKERS => [+ WORKERS 0.0],
+        HOSTS => (list 10.1 10.2)
+    },
+    LIMITS => {
+        CONNECTIONS => [+ 100.0 50.0],
+        TIMEOUT => 30.0
+    }
+}

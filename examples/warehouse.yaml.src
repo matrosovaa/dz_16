@@ -1,0 +1,13 @@
+var AISLES := (list 1.0 2.0 3.0 4.0);
+var PRODUCTTYPES := (list 10.0 20.0 30.0);
+
+{
+    WAREHOUSE => {
+        CODE => 1001.0,
+        AISLECOUNT => [len AISLES]
+    },
+    INVENTORY => {
+        PRODUCTCOUNT => [len PRODUCTTYPES],
+        MAXSTOCK => [+ 500.0 250.0]
+    }
+}
